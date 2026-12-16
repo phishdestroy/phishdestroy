@@ -43,7 +43,7 @@ A domain is a starting point. We follow the certificates, infrastructure, code a
 <details>
 <summary><strong>Five years online, hundreds of complaints</strong></summary>
 
-Registrars say they don't allow scams. Hosts say the same. Yet some of these sites steal for years. So what happened to the complaints?
+Registrars say they don't allow scams. Hosts say the same. Yet some of these sites keep stealing for years. So what happened to the complaints?
 
 Often the report didn't show the scam. Cloaking served scanners a harmless page, so we showed what the victim sees: screenshots, archives, even video. Every scam that survives has a reason. We find it, fill the gap in the evidence, report again and log the response.
 
@@ -174,7 +174,7 @@ Wrongly listed? [Tell us.](https://phishdestroy.io/appeals/) No account, no proo
 <details>
 <summary><strong>GitHub activity, statistics & trophies</strong></summary>
 
-### <a name="stats"></a>Statistics & Activity
+### <a name="stats"></a>Statistics & activity
 
 <p align="center">
   <a href="https://stats.hyo.dev/stats/phishdestroy"><img src="https://stats.hyo.dev/api/github-stats-advanced?login=phishdestroy" width="700" alt="PhishDestroy GitHub overview from stats.hyo.dev"></a>
